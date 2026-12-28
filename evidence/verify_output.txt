@@ -1,0 +1,1 @@
+SUMMARY: ALL PASS | mode=MeadowVaccine traces=44 accepted=17 rejected=27 checks=48/48

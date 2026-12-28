@@ -1,0 +1,35 @@
+{
+ "mode": "MeadowVaccine",
+ "holdLimit": 30,
+ "slots": [
+  {
+   "id": "S1",
+   "coldCap": 4
+  },
+  {
+   "id": "S2",
+   "coldCap": 5
+  },
+  {
+   "id": "S3",
+   "coldCap": 4
+  },
+  {
+   "id": "S4",
+   "coldCap": 5
+  }
+ ],
+ "eligibility": {
+  "adult": [
+   "standard",
+   "booster"
+  ],
+  "senior": [
+   "standard",
+   "flu"
+  ],
+  "child": [
+   "pediatric"
+  ]
+ }
+}

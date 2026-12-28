@@ -1,0 +1,5 @@
+slot_id,window,capacity,constraint
+S1,half-day,4,cold-chain capacity
+S2,half-day,5,cold-chain capacity
+S3,half-day,4,cold-chain capacity
+S4,half-day,5,cold-chain capacity
